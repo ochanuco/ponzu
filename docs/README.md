@@ -6,9 +6,9 @@ This archive contains the current project decisions and initial design documents
 
 ## Files
 
-- `ADR.md` — Architecture Decision Records
+- `ADR.md` — Architecture Decision Records (index; decisions in `adr/`)
 - `ROADMAP.md` — Development roadmap
-- `DESIGN.md` — Initial system design
+- `DESIGN.md` — Initial system design (index; sections 4–10 in `design/`)
 - `SECURITY.md` — Public repository and secrets handling policy
 
 ## Current MVP Scope
