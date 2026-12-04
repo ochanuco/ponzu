@@ -27,3 +27,12 @@ jobs:
         uv run ruff check .
         uv run ruff format --check .
         uv run pytest -q
+
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: ochanuco/.github/actions/docs-lint@76e5200368f56848e54dd7b7f37f23b092f8dd4b # v1.11.0
