@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   ci:
-    uses: ochanuco/.github/.github/workflows/uv.yml@ddb8e656d5e975d255c122b0090df4efcb7a5cae # v1.8.0
+    uses: ochanuco/.github/.github/workflows/uv.yml@c724242df4cdac7db8ace8269368195f8dab56cc # v1.9.0
     with:
       runs-on: macos-15 # Apple Silicon, matching the ADR-009 target platform.
       python-version: "3.11"
